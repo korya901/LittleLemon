@@ -1,0 +1,4 @@
+Django==5.2.17
+djangorestframework==3.18.0
+djoser==2.3.4
+django-filter==26.1
